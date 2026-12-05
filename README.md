@@ -1,4 +1,6 @@
-Hello there! 👋 I'm **Fosimubo Olubo**, a frontend-focused Web Developer based in Nigeria.
+Hello there! 👋 I'm **Olubo Fosimubo Joshua**, a frontend-focused Web Developer.
+
+**A note on my GitHub activity:** Much of my professional work has been carried out in private and organization-owned repositories, so my public GitHub activity doesn't fully reflect my development experience or the work I've been involved in. For a better overview of my professional experience and projects, feel free to check out my [resume](https://drive.google.com/file/d/1vjoYJmbdSCP5Qt0QgGilCx6M8qXqzk5e/view).
 
 I build scalable, responsive, and high-performance web applications, primarily with **JavaScript, TypeScript, React, and Next.js**.
 
